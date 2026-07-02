@@ -4,7 +4,7 @@
 
 This is a fork of the original [webview_go][webview] repository which just changes the linux gtk cgo directive to use `webkit2gtk-4.1` instead of `webkitgtk-4.0` so that I can import it into linux projcects using 4.1.
 
-This version is tagged `0.10.1` which matches the latest (but untagged) upsteream commit `6173450`.
+This version is tagged `v0.10.1` which matches the latest (but untagged) upsteream commit `6173450`.
 
 🔴🔴🔴
 
