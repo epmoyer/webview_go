@@ -1,3 +1,3 @@
-module github.com/webview/webview_go
+module github.com/epmoyer/webview_go
 
 go 1.13
